@@ -4,7 +4,7 @@
 
 - Họ và tên: Trần Phú Thái
 - MSSV: 2A202604001
-- Link repo và commit code đã chạy: https://github.com/phuthaitran/K5-L3B-Track3-Day18-TranPhuThai-2A202604001-MemorySystems4Agent
+- Link repo và commit code đã chạy: https://github.com/phuthaitran/K5-L3B-Track3-Day18-TranPhuThai-2A202604001-MemorySystems4Agent, commit `45241b0`
 - Python, hệ điều hành, lệnh cài đặt và chạy: 
     - Hệ điều hành: Ubuntu 24.04 trong WSL (Windows 11)
     - Python: Python 3.12.3 (chạy trong `.venv`)
